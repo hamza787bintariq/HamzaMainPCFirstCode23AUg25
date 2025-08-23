@@ -6,7 +6,7 @@ class Mobile {
 // 🔥 এখানে toString যোগ করলাম
   String toString() {
     return 'Mobile(name: $name, location: $location)';
-
+//hamza
   }///Dart-এর ভেতরে প্রতিটা অবজেক্ট (যেমন Mobile) আসলে অনেক ডেটা রাখে।
 ///
 ///  কিন্তু তুমি যখন সরাসরি print(object) করো, তখন Dart ভাবে:
