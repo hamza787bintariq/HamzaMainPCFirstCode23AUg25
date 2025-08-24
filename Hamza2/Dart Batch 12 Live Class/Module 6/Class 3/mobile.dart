@@ -21,5 +21,4 @@ class Mobile {
 //toString() ছাড়া: Dart নিজে থেকে instance দেখায়।
 
 //  toString() সহ: তুমি নিজে বলো Dart-কে, “এইভাবে আমার নাম-লোকেশন দেখাও।”
-
 }
